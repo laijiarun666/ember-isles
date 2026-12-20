@@ -1,5 +1,11 @@
 # Ember Isles
 
+[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/laijiarun666/ember-isles/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/laijiarun666/ember-isles/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200) on make.fun.
+
 The last courier run of the day, flown into the sunset. A complete flight
 game in plain static files — no engine, no assets, no network — where you
 pilot a floatplane over a low-poly archipelago at last light.
